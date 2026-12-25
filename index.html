@@ -20,10 +20,11 @@
 </head>
 <body>
 <h1>SkyGo Privacy Policy</h1>
-<p class="sub">Last updated: 1 December 2026</p>
+<p class="sub">Last updated: 26 December 2026</p>
 
 <h2>1. Who we are</h2>
 <p>SkyGo ("we", "us") provides a VPN application. This policy explains what data we collect and why.</p>
+<p>On Android, SkyGo uses the Android <strong>VpnService</strong> API. The VpnService is used only to create a device-level encrypted tunnel that routes your internet traffic through our VPN server. We do not inspect, modify, inject into, or monetize your traffic, and we do not use the VpnService to read other apps' data or to serve advertising.</p>
 
 <h2>2. Data we collect</h2>
 <ul>
@@ -63,7 +64,8 @@
 <p>Account and usage records are kept while your account is active and for up to 90 days afterwards for abuse prevention, then deleted.</p>
 
 <h2>7. Security</h2>
-<p>Traffic between the app and our servers is protected by the VPN protocol. Account tokens are stored hashed on our servers.</p>
+<p>Traffic between the app and our servers is protected by the VPN protocol, and API requests are sent over HTTPS. Account tokens are stored hashed on our servers.</p>
+<p>On Android, the VpnService is used solely to build the encrypted tunnel to our VPN server. We do not intercept, alter, or monetize the traffic of other apps.</p>
 
 <h2>8. Children</h2>
 <p>The service is not directed to children under 13.</p>
